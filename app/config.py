@@ -45,6 +45,6 @@ def settings() -> Settings:
         chat_model=_get("CHAT_MODEL", "claude-opus-5-5"),
         ai_replies_per_day=_int("AI_REPLIES_PER_DAY", 2000),
         client_name=_get("CLIENT_NAME"),
-        greatodeal_whatsapp="".join(ch for ch in _get("GREATODEAL_WHATSAPP") if ch.isdigit()),
+        greatodeal_whatsapp="".join(ch for ch in _get("GREATODEAL_WHATSAPP", "923011060841") if ch.isdigit()),
         greatodeal_url=_get("GREATODEAL_URL", "https://greatodeal.tech"),
     )
