@@ -1,0 +1,44 @@
+/* A simple blue and white tech palette. Change a colour here and the whole demo follows.
+   (No brand colours were given for the client, so these are a neutral choice.) */
+:root {
+  /* page */
+  --background: #f4f7fb;
+  --foreground: #0f1b2d;
+  --card: #ffffff;
+  --muted: #eef3f9;
+  --muted-foreground: #5b6b80;
+  --border: #dbe4ef;
+
+  /* buttons */
+  --primary: #1d4ed8;
+  --primary-foreground: #ffffff;
+
+  /* the blue */
+  --brand: #3b82f6;
+  --brand-deep: #1d4ed8;
+  --brand-soft: #eaf2ff;
+  --brand-ink: #1e3a8a;
+  --ring: #60a5fa;
+
+  --danger: #dc2626;
+
+  /* shape and depth */
+  --radius: .75rem;
+  --shadow-soft: 0 10px 30px -14px rgba(15, 27, 45, .28);
+  --shadow-card: 0 1px 2px rgba(15, 27, 45, .05), 0 12px 28px -20px rgba(15, 27, 45, .35);
+  --gradient-hero: linear-gradient(180deg, #ffffff 0%, #eaf2ff 100%);
+
+  /* type */
+  --font-display: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  /* only the chat window keeps the WhatsApp look */
+  --wa-header: #008069;
+  --wa-bg: #efeae2;
+  --wa-in: #ffffff;
+  --wa-out: #d9fdd3;
+  --wa-text: #111b21;
+  --wa-meta: #667781;
+  --wa-tick: #53bdeb;
+  --wa-send: #00a884;
+}

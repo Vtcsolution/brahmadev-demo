@@ -1,0 +1,15 @@
+[Unit]
+Description=Brahmadev Infotech AI demo
+After=network.target postgresql.service
+
+[Service]
+WorkingDirectory=/var/www/brahmadev-demo
+ExecStart=/var/www/brahmadev-demo/.venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8420 --proxy-headers
+Restart=always
+RestartSec=3
+User=www-data
+Group=www-data
+LimitCORE=0
+
+[Install]
+WantedBy=multi-user.target
