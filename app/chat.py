@@ -17,7 +17,7 @@ from .models import Lead, Message, Visit
 from .tools import Ctx, definitions, run
 
 log = logging.getLogger("chat")
-HISTORY = 30          # messages the agent reads back
+HISTORY = 14          # messages the agent reads back
 MAX_STEPS = 6         # tool rounds per customer message
 MAX_TEXT = 600        # characters in one customer message
 
@@ -88,7 +88,7 @@ def think(db: Session, visitor: str, ctx: Ctx, client=None) -> str:  # noqa: ANN
     client = client or _client()
     words = ""
     for _ in range(MAX_STEPS):
-        r = client.messages.create(model=settings().chat_model, max_tokens=800, system=system, tools=_tools(), messages=messages)
+        r = client.messages.create(model=settings().chat_model, max_tokens=500, system=system, tools=_tools(), messages=messages)
         content, calls = [], []
         for block in r.content:
             if block.type == "text":

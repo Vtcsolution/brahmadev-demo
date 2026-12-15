@@ -42,7 +42,7 @@ def settings() -> Settings:
         openai_api_key=_get("OPENAI_API_KEY"),
         openai_model=_get("OPENAI_MODEL", "gpt-4.1"),
         anthropic_api_key=_get("ANTHROPIC_API_KEY"),
-        chat_model=_get("CHAT_MODEL", "claude-opus-5-5"),
+        chat_model=_get("CHAT_MODEL", "claude-haiku-5-5"),
         ai_replies_per_day=_int("AI_REPLIES_PER_DAY", 2000),
         client_name=_get("CLIENT_NAME"),
         greatodeal_whatsapp="".join(ch for ch in _get("GREATODEAL_WHATSAPP", "923011060841") if ch.isdigit()),
